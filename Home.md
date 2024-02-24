@@ -1,2 +1,1 @@
 Welcome to the LLD-PhoneBook wiki!
-### The "## Linked List Phonebook" project is a phonebook application that uses a linked list data structure to store contacts. It allows users to add, search, and delete contacts from the phonebook. The project also includes event scheduling functionality and ensures that contacts and events are managed efficiently and without conflicts.
